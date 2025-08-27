@@ -1,0 +1,5 @@
+{
+  "name": "Universal Blueprint Generator",
+  "description": "An interactive web application that transforms your system ideas into detailed, production-ready architectural blueprints using AI. Input your concept and receive a comprehensive design covering foundation, security, and future-proofing.",
+  "requestFramePermissions": []
+}
